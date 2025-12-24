@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  frontend:
+    build: .
+    container_name: todo-frontend
+    ports:
+      - "7090:80"
+    networks:
+      - todo-network
+
+networks:
+  todo-network:
+    external: true
